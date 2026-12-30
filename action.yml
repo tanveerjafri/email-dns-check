@@ -1,0 +1,24 @@
+name: Email DNS check
+description: Check SPF (with the 10-lookup limit), DKIM, DMARC, MX, MTA-STS, TLS-RPT and BIMI for your domains.
+author: Tanveer Jafri
+branding:
+  icon: mail
+  color: blue
+inputs:
+  domains:
+    description: Domains to check, separated by commas, spaces or new lines.
+    required: true
+  selectors:
+    description: DKIM selectors to check besides the common ones, for example google,s1.
+    required: false
+    default: ""
+  fail-on:
+    description: When to fail the step - fail (default), warn, or never.
+    required: false
+    default: fail
+outputs:
+  status:
+    description: The worst result across all domains - pass, warn or fail.
+runs:
+  using: node20
+  main: action/index.js

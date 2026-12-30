@@ -1,0 +1,14 @@
+{
+  "name": "email-dns-check",
+  "version": "1.0.0",
+  "description": "Check SPF (with the 10-lookup limit), DKIM, DMARC, MX, MTA-STS, TLS-RPT and BIMI for a domain. CLI and GitHub Action, no dependencies.",
+  "bin": { "email-dns-check": "bin/email-dns-check.js" },
+  "main": "src/checks.js",
+  "files": ["bin", "src", "action", "action.yml"],
+  "scripts": { "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=18" },
+  "keywords": ["spf", "dkim", "dmarc", "email", "dns", "deliverability", "github-action"],
+  "author": "Tanveer Jafri (https://tanveerjafri.com)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/tanveerjafri/email-dns-check.git" }
+}
