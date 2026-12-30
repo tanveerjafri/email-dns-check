@@ -69,6 +69,8 @@ The results appear as a table in the job summary, with each failure and warning 
 
 ## Use it in code
 
+Install it from GitHub with `npm install github:tanveerjafri/email-dns-check`, then:
+
 ```js
 const { checkDomain } = require('email-dns-check');
 
